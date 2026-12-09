@@ -69,6 +69,7 @@ exclude.workspace = true
 
 [package.metadata.details]
 title = "Workflowy API client"
+profiles = ["api-client"]
 
 [lints]
 workspace = true
